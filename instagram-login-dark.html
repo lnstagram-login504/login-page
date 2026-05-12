@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0"/>
+  <title>Instagram</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #1a2332;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+    }
+
+    .lang {
+      margin-top: 18px;
+      font-size: 14px;
+      color: #e0e0e0;
+      font-weight: 400;
+      letter-spacing: 0.2px;
+    }
+
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 420px;
+      padding: 0 24px;
+      gap: 0;
+    }
+
+    .ig-icon {
+      margin-bottom: 48px;
+    }
+
+    .ig-icon img {
+      width: 90px;
+      height: 90px;
+      border-radius: 22px;
+    }
+
+    .ig-input {
+      width: 100%;
+      background: rgba(255,255,255,0.07);
+      border: 1.5px solid rgba(255,255,255,0.18);
+      border-radius: 14px;
+      font-size: 16px;
+      font-family: 'DM Sans', sans-serif;
+      color: #fff;
+      padding: 18px 18px;
+      margin-bottom: 12px;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+      -webkit-appearance: none;
+    }
+
+    .ig-input:focus {
+      border-color: rgba(255,255,255,0.5);
+      background: rgba(255,255,255,0.1);
+    }
+
+    .ig-input::placeholder {
+      color: rgba(255,255,255,0.45);
+      font-size: 16px;
+    }
+
+    .ig-btn-login {
+      width: 100%;
+      background: #0095f6;
+      color: #fff;
+      border: none;
+      border-radius: 28px;
+      font-size: 17px;
+      font-weight: 600;
+      font-family: 'DM Sans', sans-serif;
+      padding: 17px;
+      margin-top: 4px;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+      letter-spacing: 0.2px;
+    }
+
+    .ig-btn-login:hover { opacity: 0.9; }
+    .ig-btn-login:active { opacity: 0.75; transform: scale(0.99); }
+
+    .ig-forgot {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #fff;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .ig-forgot:hover { opacity: 0.75; }
+
+    .bottom {
+      width: 100%;
+      max-width: 420px;
+      padding: 0 24px 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .ig-btn-create {
+      width: 100%;
+      background: transparent;
+      color: #4ea3f7;
+      border: 1.5px solid #4ea3f7;
+      border-radius: 28px;
+      font-size: 17px;
+      font-weight: 500;
+      font-family: 'DM Sans', sans-serif;
+      padding: 16px;
+      cursor: pointer;
+      transition: background 0.15s;
+      letter-spacing: 0.2px;
+    }
+
+    .ig-btn-create:hover { background: rgba(78,163,247,0.08); }
+
+    .meta-logo {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    /* Meta infinity logo */
+    .meta-inf {
+      width: 22px;
+      height: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <span class="lang">English (US)</span>
+
+  <div class="main">
+    <!-- Instagram Camera Icon -->
+    <div class="ig-icon">
+      <svg width="90" height="90" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="igG" cx="30%" cy="107%" r="150%" fx="30%" fy="107%">
+            <stop offset="0%"   stop-color="#FFD600"/>
+            <stop offset="15%"  stop-color="#FF7A00"/>
+            <stop offset="30%"  stop-color="#FF0069"/>
+            <stop offset="55%"  stop-color="#D300C5"/>
+            <stop offset="80%"  stop-color="#7638FA"/>
+            <stop offset="100%" stop-color="#5B51D8"/>
+          </radialGradient>
+          <clipPath id="sq">
+            <rect x="10" y="10" width="180" height="180" rx="50"/>
+          </clipPath>
+        </defs>
+        <!-- Outer rounded square border -->
+        <rect x="10" y="10" width="180" height="180" rx="50" fill="none" stroke="url(#igG)" stroke-width="16"/>
+        <!-- Main lens circle -->
+        <circle cx="100" cy="103" r="44" fill="none" stroke="url(#igG)" stroke-width="16"/>
+        <!-- Flash dot top-right -->
+        <circle cx="152" cy="52" r="12" fill="url(#igG)"/>
+      </svg>
+    </div>
+
+    <input class="ig-input" type="text" placeholder="Username, email or mobile number" autocomplete="username"/>
+    <input class="ig-input" type="password" placeholder="Password" autocomplete="current-password"/>
+    <button class="ig-btn-login">Log in</button>
+    <a href="#" class="ig-forgot">Forgot password?</a>
+  </div>
+
+  <div class="bottom">
+    <button class="ig-btn-create">Create new account</button>
+    <div class="meta-logo">
+      <!-- Meta infinity symbol -->
+      <svg class="meta-inf" viewBox="0 0 36 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3.5 11C3.5 7.5 5.5 4.5 8 4.5C10 4.5 11.5 6 13 8.5L18 17C19.5 19.5 21.5 21.5 24.5 21.5C29 21.5 32.5 17 32.5 11C32.5 5 29 0.5 24.5 0.5C21.5 0.5 19.5 2.5 18 5" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path d="M3.5 11C3.5 17 7 21.5 11.5 21.5C14.5 21.5 16.5 19.5 18 17L13 8.5C11.5 6 10 4.5 8 4.5" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path d="M18 5C19.5 2.5 21.5 0.5 24.5 0.5" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+      </svg>
+      Meta
+    </div>
+  </div>
+
+</body>
+</html>
